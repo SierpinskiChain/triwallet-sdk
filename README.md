@@ -1,5 +1,16 @@
 # @sierpinskichain/triwallet-sdk
 
+> **DEPRECATED.** This package is deprecated and has been merged into
+> [`@sierpinskichain/sdk`](https://www.npmjs.com/package/@sierpinskichain/sdk).
+> Use the subpath exports instead:
+>
+> ```ts
+> import { connectTriWallet } from "@sierpinskichain/sdk/triwallet";
+> import { TriWalletProvider, useTriWallet } from "@sierpinskichain/sdk/triwallet-react";
+> ```
+>
+> This repository is archived and receives no further updates.
+
 TriWallet connector SDK for dApps on the [Sierpinski](https://sierpinskichain.com) blockchain.
 
 Popup-based wallet connection using the postMessage protocol — open TriWallet, user approves, receive `.sp` address back.
